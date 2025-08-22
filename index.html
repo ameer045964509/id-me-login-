@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IDME KPM: Cara Daftar, Login & Sistem (idme.moe.gov.my) 2025</title>
+  <meta name="description" content="Panduan lengkap IDME KPM 2025 merangkumi cara daftar, login, fungsi sistem idme.moe.gov.my, penyelesaian masalah, dan soalan lazim." />
+  <style>
+    :root {
+      --bg: #0f1222;
+      --bg-soft: #131735;
+      --card: #171a3d;
+      --text: #e9eefb;
+      --muted: #aab3d0;
+      --brand: #7c8cff;
+      --brand-2: #4cd2cf;
+      --accent: #ffb86b;
+      --success: #47d18c;
+      --warning: #ffd166;
+      --danger: #ff6b6b;
+      --shadow: 0 20px 45px rgba(0,0,0,.35);
+      --radius-xl: 24px;
+      --radius-2xl: 32px;
+      --radius-full: 9999px;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin:0; padding:0; background: var(--bg); color: var(--text); font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; }
+    a { color: var(--brand-2); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { width: min(1100px, 92vw); margin: 0 auto; }
+
+    /* Header */
+    header {
+      position: sticky; top: 0; z-index: 50;
+      background: linear-gradient(180deg, rgba(15,18,34,.95), rgba(15,18,34,.85));
+      backdrop-filter: blur(8px); border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    .nav { display:flex; align-items:center; justify-content:space-between; padding: 14px 0; }
+    .brand { display:flex; align-items:center; gap:.75rem; font-weight:800; letter-spacing:.3px; }
+    .logo { width:38px; height:38px; border-radius: 10px; background:
+        radial-gradient(120px 60px at 60% -20%, rgba(124,140,255,.45), transparent 60%),
+        radial-gradient(140px 70px at -10% 110%, rgba(76,210,207,.35), transparent 60%),
+        linear-gradient(135deg, #3a48ff, #56dedb);
+      box-shadow: 0 8px 24px rgba(86, 222, 219, .25);
+    }
+    nav ul { list-style:none; display:flex; gap:1rem; padding:0; margin:0; }
+    nav a { padding:10px 14px; border-radius: 999px; color: var(--text); opacity:.85; border:1px solid transparent; }
+    nav a:hover { opacity:1; border-color: rgba(255,255,255,.12); }
+
+    /* Hero */
+    .hero { position:relative; overflow:hidden; }
+    .hero-wrap { display:grid; grid-template-columns: 1.15fr .85fr; gap: 2rem; align-items: center; padding: 64px 0 36px; }
+    .badge { display:inline-flex; align-items:center; gap:.4rem; padding:6px 10px; border-radius: var(--radius-full); background: rgba(124,140,255,.1); border:1px solid rgba(124,140,255,.25); font-size:.85rem; color:#cdd6ff; }
+    .title { font-size: clamp(32px, 3.4vw, 48px); line-height:1.12; margin:12px 0 12px; font-weight:900; }
+    .lead { font-size: clamp(16px, 1.6vw, 18.5px); color: var(--muted); margin: 0 0 18px; }
+    .cta { display:flex; gap: 12px; margin-top: 10px; flex-wrap: wrap; }
+    .btn { padding: 12px 18px; border-radius: var(--radius-full); font-weight: 700; letter-spacing:.2px; border:1px solid transparent; }
+    .btn-primary { background: linear-gradient(135deg, var(--brand), var(--brand-2)); color:#0c1222; box-shadow: 0 8px 24px rgba(124,140,255,.25); }
+    .btn-ghost { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.12); color: var(--text); }
+
+    .hero-art { position:relative; aspect-ratio: 4/3; border-radius: var(--radius-2xl); background: radial-gradient(90% 140% at 10% 20%, rgba(124,140,255,.16), transparent 60%),
+      radial-gradient(90% 140% at 90% 90%, rgba(76,210,207,.14), transparent 60%),
+      linear-gradient(160deg, #1b1f46, #0f1222 40%);
+      border:1px solid rgba(255,255,255,.1); box-shadow: var(--shadow);
+    }
+    .hero-art::after { content:""; position:absolute; inset: 18px; border-radius: 20px; background:
+      repeating-linear-gradient(45deg, rgba(255,255,255,.04), rgba(255,255,255,.04) 10px, transparent 10px, transparent 20px);
+      mask: radial-gradient(60% 60% at 70% 35%, rgba(0,0,0,.9), transparent 70%);
+    }
+
+    /* Quick stats */
+    .stats { display:grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 26px 0 6px; }
+    .stat { background: var(--card); border:1px solid rgba(255,255,255,.08); padding: 16px; border-radius: 18px; text-align:center; box-shadow: var(--shadow); }
+    .stat .num { font-size: 28px; font-weight:900; }
+    .stat .lbl { color: var(--muted); font-size: .95rem; }
+
+    /* Content */
+    .grid { display:grid; grid-template-columns: 1.6fr .9fr; gap: 2rem; }
+    section { background: var(--bg-soft); border:1px solid rgba(255,255,255,.08); padding: 26px; border-radius: var(--radius-xl); box-shadow: var(--shadow); }
+    h2 { font-size: 1.6rem; margin: 0 0 12px; }
+    h3 { font-size: 1.2rem; margin: 18px 0 8px; }
+    p { color: var(--text); opacity: .95; }
+    .muted { color: var(--muted); }
+    .list { margin: 8px 0 0 0; padding: 0 0 0 20px; }
+
+    /* Cards & callouts */
+    .cards { display:grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+    .card { background: var(--card); border:1px solid rgba(255,255,255,.08); padding: 18px; border-radius: 18px; box-shadow: var(--shadow); }
+    .callout { display:flex; gap: .8rem; padding: 14px; border-radius: 16px; background: rgba(71,209,140,.08); border:1px solid rgba(71,209,140,.2); }
+    .callout.warn { background: rgba(255,177,66,.08); border-color: rgba(255,177,66,.25); }
+    .callout.danger { background: rgba(255,107,107,.08); border-color: rgba(255,107,107,.25); }
+
+    /* Table */
+    table { width:100%; border-collapse: collapse; overflow:hidden; border-radius: 16px; }
+    th, td { padding: 12px 14px; border-bottom: 1px solid rgba(255,255,255,.08); text-align:left; }
+    thead th { background: #1b1f46; }
+    tbody tr:hover { background: rgba(255,255,255,.03); }
+
+    /* TOC */
+    .toc ul { list-style:none; padding:0; margin:0; display:grid; gap:.5rem; }
+    .toc a { display:block; padding:10px 12px; border-radius: 12px; background: rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08); }
+
+    /* Footer */
+    footer { margin: 28px 0 60px; color: var(--muted); text-align:center; }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .hero-wrap { grid-template-columns: 1fr; padding-top: 40px; }
+      .grid { grid-template-columns: 1fr; }
+      .cards { grid-template-columns: 1fr 1fr; }
+      .stats { grid-template-columns: 1fr 1fr 1fr; }
+    }
+    @media (max-width: 640px) {
+      .cards { grid-template-columns: 1fr; }
+      .stats { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><div class="logo"></div> IDME KPM 2025</div>
+      <nav aria-label="Utama">
+        <ul>
+          <li><a href="#pengenalan">Pengenalan</a></li>
+          <li><a href="#daftar">Cara Daftar</a></li>
+          <li><a href="#login">Cara Login</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-wrap">
+        <div>
+          <div class="badge">Panduan Lengkap • Dikemas kini 2025</div>
+          <h1 class="title">IDME KPM: Cara Daftar, Login & Sistem (idme.moe.gov.my) 2025</h1>
+          <p class="lead" id="pengenalan">
+            IDME KPM ialah portal pengurusan identiti dan akses untuk warga pendidikan di bawah Kementerian Pendidikan Malaysia. Artikel ini menerangkan langkah lengkap pendaftaran, pengesahan dan log masuk, termasuk ciri serta penyelesaian masalah lazim. Untuk rujukan utama sistem, lawati <a href="https://id-mekpm.my/">idme moe gov my</a>.
+          </p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#daftar">Mula Daftar</a>
+            <a class="btn btn-ghost" href="#sistem">Fungsi Sistem</a>
+          </div>
+          <div class="stats" aria-label="Statistik ringkas">
+            <div class="stat"><div class="num">2025</div><div class="lbl">Panduan Semasa</div></div>
+            <div class="stat"><div class="num">10+</div><div class="lbl">Ciri Penting</div></div>
+            <div class="stat"><div class="num">5 min</div><div class="lbl">Anggaran Masa Daftar</div></div>
+          </div>
+        </div>
+        <div class="hero-art" role="img" aria-label="Ilustrasi abstrak IDME KPM"></div>
+      </div>
+    </section>
+
+    <div class="grid" style="margin-top: 18px;">
+      <!-- Kandungan utama -->
+      <section id="sistem">
+        <h2>Apakah IDME KPM?</h2>
+        <p>
+          IDME (Identity Management & Engagement) KPM merupakan sistem bersepadu untuk mengurus identiti pengguna (guru, murid, ibu bapa/penjaga, serta staf sokongan) dan akses ke pelbagai aplikasi ekosistem pendidikan seperti SSO, profil pengguna, pengurusan kelayakan dan log aktiviti.
+        </p>
+        <div class="cards" style="margin-top:12px;">
+          <div class="card">
+            <h3>Kenapa Penting</h3>
+            <ul class="list">
+              <li>Akses tunggal (SSO) ke aplikasi berkaitan KPM.</li>
+              <li>Pengurusan data pengguna yang konsisten & selamat.</li>
+              <li>Memudahkan pemantauan peranan & kebenaran.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Keperluan Asas</h3>
+            <ul class="list">
+              <li>Emel aktif (disaran emel rasmi/pendidikan).</li>
+              <li>No. kad pengenalan/MyKid (bagi murid) atau IC/Pasport.</li>
+              <li>No. telefon bimbit untuk OTP.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Ciri Utama</h3>
+            <ul class="list">
+              <li>Profil pengguna & kemas kini maklumat.</li>
+              <li>Pengurusan kata laluan & 2FA/OTP.</li>
+              <li>Riwayat log & keselamatan akaun.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout" style="margin-top:16px;">
+          <div>💡</div>
+          <div>
+            <strong>Tip pantas:</strong> Sediakan semua maklumat diri/anak sebelum mendaftar untuk mempercepatkan proses dan mengelak ralat pengesahan.
+          </div>
+        </div>
+
+        <h2 id="daftar" style="margin-top:22px;">Cara Daftar IDME KPM (2025)</h2>
+        <ol class="list">
+          <li>Buka portal IDME KPM pada pelayar moden (Chrome, Edge, Firefox).</li>
+          <li>Pilih <em>Pendaftaran Pengguna Baharu</em>.</li>
+          <li>Masukkan maklumat pengenalan (IC/MyKid/Pasport) dan butiran peribadi yang diminta.</li>
+          <li>Sahkan emel & no. telefon melalui OTP yang dihantar.</li>
+          <li>Cipta kata laluan kukuh (min. 12 aksara, gabung huruf besar/kecil, angka & simbol).</li>
+          <li>Tetapkan soalan keselamatan & semak semula ringkasan butiran.</li>
+          <li>Hantar pendaftaran dan tunggu notifikasi pengesahan sistem.</li>
+        </ol>
+
+        <div class="callout warn" style="margin-top:12px;">
+          <div>⚠️</div>
+          <div>
+            <strong>Elak duplikasi:</strong> Jika anda sudah pernah menggunakan mana-mana aplikasi KPM dengan SSO yang sama, cuba opsyen <em>Set Semula Kata Laluan</em> sebelum daftar baharu.
+          </div>
+        </div>
+
+        <h2 id="login" style="margin-top:22px;">Cara Login IDME KPM</h2>
+        <ol class="list">
+          <li>Layari halaman log masuk IDME.</li>
+          <li>Masukkan ID pengguna / emel berdaftar dan kata laluan.</li>
+          <li>Lengkapkan pengesahan OTP/2FA (jika diaktifkan).</li>
+          <li>Tekan <em>Log Masuk</em> untuk akses ke papan pemuka dan aplikasi berkaitan.</li>
+        </ol>
+
+        <h3>Penyelesaian Masalah Log Masuk</h3>
+        <ul class="list">
+          <li><strong>Lupa kata laluan:</strong> Gunakan fungsi <em>Reset Password</em> dan semak emel/OTP.</li>
+          <li><strong>OTP tidak diterima:</strong> Pastikan talian stabil, semak folder Spam/Promosi, atau cuba <em>resend</em> selepas 60 saat.</li>
+          <li><strong>Akaun terkunci:</strong> Tunggu tempoh buka kunci automatik atau hubungi pentadbir institusi.</li>
+          <li><strong>Data tidak padan:</strong> Semak ejaan nama/IC, format tarikh lahir dan pastikan tiada ruang tambahan.</li>
+        </ul>
+
+        <h2 style="margin-top:22px;">Amalan Keselamatan Disyorkan</h2>
+        <ul class="list">
+          <li>Aktifkan 2FA/OTP dan tukar kata laluan setiap 90 hari.</li>
+          <li>Jangan kongsi OTP atau pautan set semula dengan sesiapa.</li>
+          <li>Log keluar selepas guna komputer awam & kosongkan cache pelayar.</li>
+          <li>Semak log aktiviti di profil untuk kesan capaian luar biasa.</li>
+        </ul>
+
+        <h2 style="margin-top:22px;">Ringkasan Ciri & Peranan</h2>
+        <table aria-label="Ringkasan ciri mengikut peranan">
+          <thead>
+            <tr><th>Peranan</th><th>Akses Utama</th><th>Catatan</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Guru</td><td>SSO aplikasi PdP, kemas kini profil, laporan</td><td>Disyorkan aktifkan 2FA</td></tr>
+            <tr><td>Murid</td><td>Akses bahan pembelajaran, akaun pelajar</td><td>Pengawasan penjaga untuk akaun bawah umur</td></tr>
+            <tr><td>Ibu Bapa/Penjaga</td><td>Semakan rekod anak, notifikasi</td><td>Pastikan nombor telefon aktif</td></tr>
+            <tr><td>Staf/Pentadbir</td><td>Pengurusan peranan & kebenaran</td><td>Ikuti SOP keselamatan institusi</td></tr>
+          </tbody>
+        </table>
+
+        <h2 id="faq" style="margin-top:22px;">Soalan Lazim (FAQ)</h2>
+        <h3>Adakah pendaftaran berbayar?</h3>
+        <p>Tidak, pendaftaran IDME KPM adalah percuma.</p>
+        <h3>Bagaimana jika emel ditukar?</h3>
+        <p>Kemas kini emel melalui profil akaun dan sahkan dengan OTP baharu.</p>
+        <h3>Bolehkah satu nombor telefon digunakan untuk beberapa akaun?</h3>
+        <p>Bergantung kepada polisi semasa. Amnya, disarankan satu nombor unik bagi setiap pengguna untuk tujuan keselamatan OTP.</p>
+        <h3>Apakah keperluan kata laluan?</h3>
+        <p>Sekurang-kurangnya 12 aksara, gabungan huruf besar/kecil, angka dan simbol.</p>
+
+        <div class="callout danger" style="margin-top:14px;">
+          <div>❗</div>
+          <div>
+            <strong>Peringatan:</strong> Hanya log masuk melalui halaman rasmi. Abaikan mesej/phishing yang meminta OTP atau kata laluan anda.
+          </div>
+        </div>
+      </section>
+
+      <!-- Sidebar -->
+      <aside>
+        <section class="toc">
+          <h2>Isi Kandungan</h2>
+          <ul>
+            <li><a href="#pengenalan">Pengenalan</a></li>
+            <li><a href="#sistem">Apakah IDME</a></li>
+            <li><a href="#daftar">Cara Daftar</a></li>
+            <li><a href="#login">Cara Login</a></li>
+            <li><a href="#faq">Soalan Lazim</a></li>
+          </ul>
+        </section>
+
+        <section style="margin-top: 18px;">
+          <h2>Tarikh Penting 2025</h2>
+          <ul class="list">
+            <li>Kemas kini garis panduan keselamatan: Q1 2025</li>
+            <li>Penambahbaikan SSO & prestasi: Q2–Q3 2025</li>
+            <li>Audit keselamatan berkala: Setiap suku</li>
+          </ul>
+        </section>
+
+        <section style="margin-top: 18px;">
+          <h2>Glosari Ringkas</h2>
+          <ul class="list">
+            <li><strong>SSO:</strong> Single Sign-On, log masuk sekali untuk akses banyak aplikasi.</li>
+            <li><strong>OTP:</strong> One-Time Password untuk pengesahan tambahan.</li>
+            <li><strong>2FA:</strong> Two-Factor Authentication, lapisan keselamatan kedua.</li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+
+    <footer>
+      <p class="muted">Artikel panduan bebas — bukan laman rasmi Kementerian Pendidikan Malaysia.</p>
+    </footer>
+  </main>
+</body>
+</html>
